@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Instalação via pip
+pip-wheel-metadata/
+*.egg
+
+# Arquivos de ambiente virtual
+.venv*/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Arquivos de log
+*.log
+
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos temporários de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de testes
+.pytest_cache/
+.coverage
+.tox/
+.nox/
+
+# Cache do Jupyter Notebook
+.ipynb_checkpoints
+
+# Arquivos de configuração pessoais
+*.env
+.env.*
+
+# Arquivos de lock do Poetry ou Pipenv
+poetry.lock
+Pipfile.lock
+
+# Arquivos do MyPy
+.mypy_cache/
+.dmypy.json
+
+# Arquivos do Pyre
+.pyre/
+
+# Arquivos do Pytype
+.pytype/
+
+# Arquivos de coverage
+htmlcov/
+coverage.xml
+
+# Arquivos de profiling
+*.prof
+
+# Arquivos do VS Code Python extension
+.python-version
